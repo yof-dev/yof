@@ -2,7 +2,7 @@
   "mcpServers": {
     "yof": {
       "command": "npx",
-      "args": ["-y", "@yof/cli", "mcp"],
+      "args": ["-y", "@yof/cli@0.4.2", "mcp"],
       "env": { "YOF_API_KEY": "${YOF_API_KEY:-}" }
     }
   }
